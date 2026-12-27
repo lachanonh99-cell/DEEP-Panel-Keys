@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090707">
+<title>DEEP • Panel Keys</title>
+<style>
+:root{--red:#ff513f;--red2:#a91f19;--bg:#080707;--panel:#171313;--panel2:#211817;--line:#49201d;--txt:#f7f2f0;--muted:#a99b98;--green:#36d879;--glow:0 0 24px #ff392533}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#40100d 0,#160b0a 32%,var(--bg) 70%);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
+#embers{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}.ember{position:absolute;bottom:-35px;animation:rise linear infinite;opacity:.0;filter:drop-shadow(0 0 8px #ff4929)}@keyframes rise{0%{transform:translateY(0) rotate(0);opacity:0}15%{opacity:.7}85%{opacity:.5}100%{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+header,main,footer{position:relative;z-index:1}.wrap{width:min(980px,100% - 28px);margin:auto}
+header{padding:26px 0 16px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:12px}.logo{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(145deg,#ff6a52,#74110e);box-shadow:0 0 28px #ff392555;font-weight:1000;font-size:22px;border:1px solid #ff9b8b55}.brand h1{font-size:19px;letter-spacing:1.8px;margin:0}.brand small{color:var(--muted);letter-spacing:2px}.pill{border:1px solid var(--line);background:#160e0d;padding:8px 12px;border-radius:999px;color:#ffb4a9;font-size:12px}
+.hero{margin:18px 0 16px;padding:28px 22px;border:1px solid #73302a;border-radius:24px;background:linear-gradient(115deg,#2b0e0cdd,#100b0bdf),radial-gradient(circle at 90% 0,#a52c1c,transparent 50%);box-shadow:var(--glow);overflow:hidden;position:relative}.hero:after{content:"";position:absolute;width:190px;height:190px;border:1px solid #ff6b5233;border-radius:50%;right:-50px;top:-70px;box-shadow:0 0 0 22px #ff6b5208,0 0 0 45px #ff6b5208}.eyebrow{color:#ff9c8e;font-size:11px;letter-spacing:3px;font-weight:800}.hero h2{font-size:clamp(28px,7vw,48px);margin:8px 0;line-height:1.08}.hero p{color:#c8b8b4;margin:8px 0 0;max-width:540px}.hero strong{color:#fff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}.stat,.panel{background:linear-gradient(145deg,#1d1514,#100d0d);border:1px solid var(--line);border-radius:18px}.stat{padding:15px}.stat b{font-size:24px;display:block}.stat span{font-size:11px;color:var(--muted)}
+.panel{padding:17px;margin:14px 0}.section-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:13px}.section-head h3{margin:0;font-size:16px}.sub{color:var(--muted);font-size:12px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.keycard{background:#0d0a0a;border:1px solid #3b2421;border-radius:15px;padding:14px;min-width:0}.keytop{display:flex;justify-content:space-between;gap:8px;align-items:center}.tag{font-size:10px;color:#ffb0a4;background:#3a1714;padding:5px 8px;border-radius:20px}.keycard h4{margin:10px 0 5px;font-size:15px}.keyval{font-family:ui-monospace,monospace;background:#1c1211;border:1px dashed #63312b;border-radius:10px;padding:11px;overflow-wrap:anywhere;color:#ffe2dc;font-size:13px;margin:10px 0}.muted{color:var(--muted);font-size:12px}.btn{border:0;border-radius:11px;padding:11px 14px;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--red),var(--red2));box-shadow:0 5px 18px #d52c242b;cursor:pointer}.btn:active{transform:scale(.98)}.btn.secondary{background:#241715;border:1px solid #60302b;box-shadow:none;color:#ffd5ce}.btn.ghost{background:transparent;border:1px solid var(--line);box-shadow:none;color:#ffb9ad}.btn.danger{background:#4b1715;border:1px solid #8a3029;box-shadow:none}.actions{display:flex;gap:8px;flex-wrap:wrap}.field{width:100%;border:1px solid #51302b;background:#0c0909;color:#fff;padding:12px;border-radius:11px;outline:none;font:inherit}.field:focus{border-color:var(--red)}label{display:block;color:#cbbab6;font-size:12px;margin:12px 0 6px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.notice{padding:12px;border-radius:12px;background:#201311;border:1px solid #60302a;color:#d7c3be;font-size:12px;line-height:1.55}.status{font-size:12px;color:var(--muted);margin-top:10px;white-space:pre-wrap}.hide{display:none!important}footer{text-align:center;padding:24px;color:#806f6b;font-size:11px}
+@media(max-width:560px){.cards{grid-template-columns:1fr}.stats{gap:7px}.stat{padding:12px}.stat b{font-size:21px}.hero{padding:24px 18px}.formgrid{grid-template-columns:1fr}.top{align-items:flex-start}}
+</style>
+</head>
+<body>
+<div id="embers"></div>
+<header><div class="wrap">
+ <div class="top"><div class="brand"><div class="logo">D</div><div><h1>DEEP • PANEL KEYS</h1><small>KEY DISTRIBUTION CENTER</small></div></div><span class="pill" id="connection">● กำลังเชื่อมต่อ</span></div>
+ <section class="hero"><div class="eyebrow">WELCOME TO DEEP NETWORK</div><h2>YOUR KEY.<br><strong>YOUR ACCESS.</strong></h2><p>ศูนย์รวมรายการคีย์จากผู้ดูแลระบบ คัดลอกคีย์ได้ในคลิกเดียว</p></section>
+ <div class="stats"><div class="stat"><b id="totalCount">0</b><span>รายการทั้งหมด</span></div><div class="stat"><b id="todayCount">0</b><span>รายการวันนี้</span></div><div class="stat"><b id="onlineState">—</b><span>สถานะระบบ</span></div></div>
+</div></header>
+<main class="wrap">
+ <section class="panel"><div class="section-head"><h3>🔥 รายการคีย์ล่าสุด</h3><span class="sub" id="updated">รอข้อมูล...</span></div><div id="keyList" class="cards"><div class="notice">กำลังโหลดรายการจาก Firebase…</div></div></section>
+ <section class="panel"><div class="section-head"><h3>🎲 สุ่มรายการ</h3><span class="sub">สุ่มจากรายการที่แสดงอยู่</span></div><div class="actions"><button class="btn" id="randomBtn">สุ่มคีย์</button><button class="btn secondary" id="copyRandom" disabled>คัดลอกผลลัพธ์</button></div><div class="keyval" id="randomResult">กดปุ่มสุ่มเพื่อเลือกรายการ</div></section>
+ <section class="panel"><div class="section-head"><h3>⏳ ตัวจับเวลารอบ</h3><span class="sub">นับถอยหลัง 24 ชั่วโมง</span></div><div style="font-size:30px;font-weight:900;letter-spacing:2px" id="timer">24:00:00</div><div class="sub">ตัวจับเวลาบนหน้าจอนี้เป็นตัวช่วยแสดงเวลาเท่านั้น</div></section>
+ <section class="panel"><div class="section-head"><h3>🔐 ผู้ดูแลระบบ</h3><span class="tag">ADMIN AREA</span></div>
+  <div id="loginArea"><div class="notice">เข้าสู่ระบบด้วยบัญชีแอดมิน Firebase Authentication (Email/Password)</div><label>อีเมลแอดมิน</label><input class="field" id="email" type="email" autocomplete="username" placeholder="admin@example.com"><label>รหัสผ่าน</label><input class="field" id="password" type="password" autocomplete="current-password" placeholder="รหัสผ่าน"><div class="actions" style="margin-top:12px"><button class="btn" id="loginBtn">เข้าสู่ระบบ</button></div></div>
+  <div id="adminArea" class="hide"><div class="notice" id="adminWelcome">เข้าสู่ระบบแอดมินแล้ว</div><label>ชื่อรายการ</label><input class="field" id="postTitle" maxlength="60" placeholder="เช่น Panel Premium"><label>คีย์ที่ต้องการเผยแพร่</label><input class="field" id="postKey" maxlength="180" placeholder="วางคีย์ที่ต้องการแจก"><div class="formgrid"><div><label>ป้ายกำกับ</label><input class="field" id="postTag" maxlength="24" placeholder="NEW / VIP"></div><div><label>วันหมดอายุ (ข้อความ)</label><input class="field" id="postExpiry" maxlength="40" placeholder="เช่น 7 วัน"></div></div><label>รายละเอียด</label><input class="field" id="postDesc" maxlength="140" placeholder="รายละเอียดสั้น ๆ"><div class="actions" style="margin-top:13px"><button class="btn" id="addBtn">＋ เผยแพร่รายการ</button><button class="btn secondary" id="logoutBtn">ออกจากระบบ</button></div><div class="sub" style="margin-top:10px">รายการที่เผยแพร่ในส่วนนี้จะอ่านได้โดยผู้เข้าชมทุกคน</div></div>
+  <div class="status" id="status"></div>
+ </section>
+ <div class="notice">หมายเหตุด้านความปลอดภัย: คีย์ที่โพสต์ในรายการสาธารณะจะมองเห็นได้กับทุกคน อย่าใส่รหัสผ่าน บัญชีส่วนตัว หรือคีย์ที่ต้องเก็บเป็นความลับ</div>
+</main><footer>DEEP • PANEL KEYS — DARK NETWORK INTERFACE</footer>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js";
+import { getAuth, onAuthStateChanged, signInWithEmailAndPassword, signOut } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js";
+import { getDatabase, ref, onValue, push, set, remove, serverTimestamp } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-database.js";
+
+// 1) ใส่ค่าจาก Firebase Web App ใน firebaseConfig
+const firebaseConfig = {
+  apiKey: "AIzaSyDF55wwHUex1GxnzAEYxjV3HTNmza884YU",
+  authDomain: "deep-panel-21fcd.firebaseapp.com",
+  databaseURL: "https://deep-panel-21fcd-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "deep-panel-21fcd",
+  storageBucket: "deep-panel-21fcd.firebasestorage.app",
+  messagingSenderId: "942034335802",
+  appId: "1:942034335802:web:3498a8ae23c34332741d03",
+  measurementId: "G-EXLM3TYPGH"
+};
+// 2) ใส่ UID ของบัญชีแอดมินที่สร้างไว้ (ใช้ตรวจ UI เท่านั้น; Rules ต้องตรวจสิทธิ์จริงอีกชั้น)
+const ADMIN_UID = "dyTyaV1yeVMvPEJ2Z0gyqFUnF3k2";
+
+const $ = id => document.getElementById(id);
+const status = msg => $("status").textContent = msg;
+let db, auth, allPosts = {}, randomKey = "";
+const validConfig = firebaseConfig.apiKey !== "ใส่_apiKey" && firebaseConfig.databaseURL.startsWith("https://");
+if(validConfig){
+ try{
+  const app=initializeApp(firebaseConfig); auth=getAuth(app); db=getDatabase(app);
+  $("connection").textContent="● เชื่อมต่อ Firebase"; $("connection").style.color="#70e6a1";
+  onValue(ref(db,"publicPosts"),snap=>{
+   allPosts=snap.val()||{}; renderPosts();
+   $("updated").textContent="อัปเดตแบบเรียลไทม์";
+  },err=>{ $("keyList").innerHTML='<div class="notice">อ่านข้อมูลไม่ได้: '+escapeHtml(err.message)+'</div>'; });
+  onAuthStateChanged(auth,user=>{
+   const isAdmin=!!user && user.uid===ADMIN_UID;
+   $("loginArea").classList.toggle("hide",isAdmin);
+   $("adminArea").classList.toggle("hide",!isAdmin);
+   $("adminWelcome").textContent=isAdmin?"เข้าสู่ระบบแล้ว: "+user.email:"";
+   if(user&&!isAdmin) status("บัญชีนี้ไม่ใช่ UID แอดมินที่กำหนดไว้ในหน้าเว็บ.");
+   else status(user?"พร้อมจัดการรายการแล้ว":"");
+  });
+ }catch(e){$("connection").textContent="● ตั้งค่าไม่สมบูรณ์";status("Firebase error: "+e.message);}
+}else{
+ $("connection").textContent="● รอตั้งค่า Firebase";
+ $("keyList").innerHTML='<div class="notice">ยังไม่ได้ใส่ firebaseConfig กรุณาแก้ค่าตัวอย่างในส่วน SCRIPT ก่อนเปิดเว็บ</div>';
+}
+function escapeHtml(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function renderPosts(){
+ const entries=Object.entries(allPosts).sort((a,b)=>(b[1].createdAt||0)-(a[1].createdAt||0));
+ $("totalCount").textContent=entries.length;
+ const today=new Date().toDateString();
+ $("todayCount").textContent=entries.filter(([,p])=>p.createdAt&&new Date(p.createdAt).toDateString()===today).length;
+ $("onlineState").textContent="LIVE";
+ if(!entries.length){$("keyList").innerHTML='<div class="notice">ยังไม่มีรายการคีย์ รอแอดมินเผยแพร่รายการแรก</div>';return;}
+ $("keyList").innerHTML=entries.map(([id,p])=>`<article class="keycard"><div class="keytop"><span class="tag">${escapeHtml(p.tag||"KEY")}</span><span class="muted">${p.createdAt?new Date(p.createdAt).toLocaleDateString("th-TH"):""}</span></div><h4>${escapeHtml(p.title||"Untitled")}</h4><div class="muted">${escapeHtml(p.description||"")}</div><div class="keyval">${escapeHtml(p.key||"")}</div><div class="keytop"><span class="muted">หมดอายุ: ${escapeHtml(p.expiry||"ไม่ระบุ")}</span><button class="btn secondary copy" data-key="${encodeURIComponent(p.key||"")}">คัดลอก</button></div>${auth?.currentUser?.uid===ADMIN_UID?`<div style="margin-top:10px"><button class="btn danger delete" data-id="${id}">ลบรายการ</button></div>`:""}</article>`).join("");
+ document.querySelectorAll(".copy").forEach(b=>b.onclick=()=>copyText(decodeURIComponent(b.dataset.key)));
+ document.querySelectorAll(".delete").forEach(b=>b.onclick=async()=>{if(confirm("ยืนยันลบรายการนี้?"))try{await remove(ref(db,"publicPosts/"+b.dataset.id));status("ลบรายการแล้ว");}catch(e){status("ลบไม่สำเร็จ: "+e.message);}});
+}
+async function copyText(text){try{await navigator.clipboard.writeText(text);status("คัดลอกแล้ว");}catch{const t=document.createElement("textarea");t.value=text;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();status("คัดลอกแล้ว");}}
+$("loginBtn").onclick=async()=>{if(!auth)return;try{await signInWithEmailAndPassword(auth,$("email").value.trim(),$("password").value);$("password").value="";status("เข้าสู่ระบบสำเร็จ");}catch(e){status("เข้าสู่ระบบไม่สำเร็จ: "+e.message);}};
+$("logoutBtn").onclick=async()=>{try{await signOut(auth);status("ออกจากระบบแล้ว");}catch(e){status(e.message);}};
+$("addBtn").onclick=async()=>{
+ const title=$("postTitle").value.trim(),key=$("postKey").value.trim();
+ if(!title||!key){status("กรอกชื่อรายการและคีย์ก่อนเผยแพร่");return;}
+ try{const item=push(ref(db,"publicPosts"));await set(item,{title,key,tag:$("postTag").value.trim()||"KEY",expiry:$("postExpiry").value.trim()||"ไม่ระบุ",description:$("postDesc").value.trim(),createdAt:Date.now()});["postTitle","postKey","postTag","postExpiry","postDesc"].forEach(id=>$(id).value="");status("เผยแพร่รายการสำเร็จ");}
+ catch(e){status("เผยแพร่ไม่สำเร็จ: "+e.message);}
+};
+$("randomBtn").onclick=()=>{const arr=Object.values(allPosts);if(!arr.length){$("randomResult").textContent="ยังไม่มีรายการให้สุ่ม";return;}const p=arr[Math.floor(Math.random()*arr.length)];randomKey=p.key||"";$("randomResult").textContent=(p.title||"คีย์")+" — "+randomKey;$("copyRandom").disabled=!randomKey;};
+$("copyRandom").onclick=()=>copyText(randomKey);
+let seconds=86400;setInterval(()=>{seconds=seconds>0?seconds-1:86400;const h=String(Math.floor(seconds/3600)).padStart(2,"0"),m=String(Math.floor(seconds%3600/60)).padStart(2,"0"),s=String(seconds%60).padStart(2,"0");$("timer").textContent=`${h}:${m}:${s}`;},1000);
+for(let i=0;i<18;i++){const e=document.createElement("span");e.className="ember";e.textContent=["🔥","✦","•"][i%3];e.style.left=Math.random()*100+"%";e.style.animationDuration=(9+Math.random()*12)+"s";e.style.animationDelay=(-Math.random()*18)+"s";e.style.fontSize=(10+Math.random()*18)+"px";$("embers").appendChild(e);}
+</script>
+</body></html>
